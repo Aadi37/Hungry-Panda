@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# Hungry-Panda
+India’s most trusted healthy food delivery app designed for people who want to eat clean, feel energetic, and live better every day. We believe that good food should be fresh, nutritious, and easily accessible—no matter how busy your lifestyle is
+>>>>>>> 62f32286312563af661fa3c7d0cd9c72bde5052a
